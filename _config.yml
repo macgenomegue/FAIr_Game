@@ -24,7 +24,7 @@ footer:
   copyright: SATLE Team
   location: University College Dublin
   social: Connect with us
-  credits: Fundings
+  credits: Funding and support
 
 # Social networks
 social:
@@ -41,7 +41,7 @@ address:
   - line: 
 
 # Credits
-credits: "The project has been supported by UCD, through funding from the National Forum/Higher Education Authority under the Strategic Alignment of Teaching and Learning Enhancement Fund (SATLE)."
+credits: "FAIR Game was developed at University College Dublin with support from the Strategic Alignment of Teaching and Learning Enhancement (SATLE) Fund, administered by the Higher Education Authority (HEA) and the National Forum for the Enhancement of Teaching and Learning in Higher Education. Further development is supported by the 2025 HEA SATLE Impact Award."
 
 # Build settings
 markdown: kramdown
