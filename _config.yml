@@ -53,8 +53,9 @@ defaults:
       path: ""
       type: "posts"
     values:
-      permalink: ""
-      
+      permalink: /scenarios/:title/
+
+# Collections
 collections:
   pages:
     output: true
