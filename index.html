@@ -1,18 +1,21 @@
+
 ---
 layout: default
 ---
+
 <!-- FAIR Game v2 Section -->
 <section id="fair-game-v2">
-  <div class="container text-center">
-
-    <h2 class="text-uppercase text-secondary">
-      Play FAIR Game v2
-    </h2>
-
-    <hr class="star-primary">
+  <div class="container">
 
     <div class="row">
-      <div class="col-lg-8 col-lg-offset-2">
+      <div class="col-lg-12 text-center">
+        <h2>Play FAIR Game v2</h2>
+        <hr class="star-primary">
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-lg-8 col-lg-offset-2 text-center">
 
         <p>
           Explore academic integrity, research ethics,
@@ -27,77 +30,28 @@ layout: default
           FAIR Game educational resources.
         </p>
 
-        <a href="https://macgenomegue.github.io/fair-game-v2/"
-           class="btn btn-success btn-lg">
-          <i class="fa fa-gamepad"></i>
-          Play FAIR Game v2
-        </a>
+        <p>
+          Play directly in your browser without installing
+          additional software.
+        </p>
 
-        <br><br>
-
-        <a href="https://github.com/macgenomegue/fair-game-v2">
-          Source code and educator documentation
-        </a>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- Scenarios Section -->
-
-<section id="scenarios" class="portfolio">
-  <div class="container">
-    <div class="text-center">
-      <h2 class="text-uppercase text-secondary mb-0">Scenarios</h2>
-      <div class="divider-custom">
-        <div class="divider-custom-line"></div>
-        <div class="divider-custom-icon"><i class="fas fa-brain"></i></div>
-        <div class="divider-custom-line"></div>
-      </div>
-    </div>
-
-    <div class="row">
-      {% for post in site.posts %}
-      <div class="col-md-4 col-sm-6 portfolio-item">
-        <a href="#scenarioModal-{{ post.modal-id }}" class="portfolio-link" data-toggle="modal">
-          <div class="caption">
-            <div class="caption-content">
-              <i class="fa fa-search-plus fa-3x"></i>
-            </div>
-          </div>
-          <img src="{{ 'img/portfolio/' | append: post.img | relative_url }}" class="img-responsive" alt="{{ post.alt }}">
-        </a>
-        <h4 class="text-center">{{ post.title }}</h4>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<!-- Scenario Modals -->
-{% for post in site.posts %}
-<div class="portfolio-modal modal fade" id="scenarioModal-{{ post.modal-id }}" tabindex="-1" role="dialog" aria-hidden="true">
-  <div class="modal-content">
-    <div class="close-modal" data-dismiss="modal">
-      <div class="lr"><div class="rl"></div></div>
-    </div>
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-8 col-lg-offset-2">
-          <div class="modal-body">
-            <h2>{{ post.title }}</h2>
-            <hr class="star-primary">
-            <img src="{{ 'img/portfolio/' | append: post.img | relative_url }}" class="img-responsive img-centered" alt="{{ post.alt }}">
-            <p>{{ post.description }}</p>
-            <button type="button" class="btn btn-default" data-dismiss="modal">
-              <i class="fa fa-times"></i> Close
-            </button>
-          </div>
+        <div style="margin-top: 30px;">
+          <a href="https://macgenomegue.github.io/fair-game-v2/"
+             class="btn btn-primary btn-lg">
+            <i class="fa fa-gamepad"></i>
+            Play FAIR Game v2
+          </a>
         </div>
+
+        <div style="margin-top: 20px;">
+          <a href="https://github.com/macgenomegue/fair-game-v2">
+            <i class="fa fa-github"></i>
+            Source code and educator documentation
+          </a>
+        </div>
+
       </div>
     </div>
+
   </div>
-</div>
-{% endfor %}
+</section>
